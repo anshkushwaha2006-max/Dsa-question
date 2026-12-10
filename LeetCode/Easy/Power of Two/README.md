@@ -5,11 +5,11 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | cpp |
-| **Solved On** | September 10, 2026 |
+| **Solved On** | December 10, 2026 |
 | **Tags** | Math, Bit Manipulation, Recursion |
 | **Link** | [View Problem](https://leetcode.com/problems/power-of-two/) |
-| **Runtime** | 0 ms |
-| **Memory** | 8 MB |
+| **Runtime** | 2 ms |
+| **Memory** | 7.9 MB |
 
 ## Problem Description
 
@@ -18,7 +18,7 @@
 <p>An integer <code>n</code> is a power of two, if there exists an integer <code>x</code> such that <code>n == 2<sup>x</sup></code>.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
 
 <pre><strong>Input:</strong> n = 1
 <strong>Output:</strong> true
