@@ -5,7 +5,7 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Medium |
 | **Language** | cpp |
-| **Solved On** | October 7, 2026 |
+| **Solved On** | December 10, 2026 |
 | **Tags** | Array, Binary Search, Ternary Search |
 | **Link** | [View Problem](https://leetcode.com/problems/peak-index-in-a-mountain-array/) |
 | **Runtime** | 0 ms |
@@ -20,7 +20,7 @@
 <p>Your task is to solve it in <code>O(log(n))</code> time complexity.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">arr = [0,1,0]</span></p>
