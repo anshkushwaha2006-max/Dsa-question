@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Check if Array Is Sorted and Rotated](./LeetCode/Easy/Check%20if%20Array%20Is%20Sorted%20and%20Rotated) - *Easy*
 - [Sum of Squares of Special Elements](./LeetCode/Easy/Sum%20of%20Squares%20of%20Special%20Elements) - *Easy*
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
